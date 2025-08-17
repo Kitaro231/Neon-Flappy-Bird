@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Flappy Bird</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1 class="game-title">NEON FLAPPY</h1>
+            <div class="score-display">
+                <span class="score-label">SCORE:</span>
+                <span class="score-value" id="score">0</span>
+            </div>
+        </div>
+        
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        
+        <div class="game-controls">
+            <div class="control-hint">
+                <span class="hint-text">Press SPACE to flap</span>
+            </div>
+            <button id="startButton" class="start-btn">START GAME</button>
+        </div>
+        
+        <div class="game-overlay" id="gameOverlay">
+            <div class="overlay-content">
+                <h2 class="overlay-title">GAME OVER</h2>
+                <div class="final-score">
+                    <span>Final Score: </span>
+                    <span id="finalScore">0</span>
+                </div>
+                <button id="restartButton" class="restart-btn">PLAY AGAIN</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
